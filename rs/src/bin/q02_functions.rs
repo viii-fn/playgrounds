@@ -25,6 +25,7 @@ fn is_prime(n: u32) -> bool {
         if n % i == 0 {
             return false;
         }
+    }
     true
 }
 
