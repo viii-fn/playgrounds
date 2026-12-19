@@ -1,5 +1,6 @@
 fn main() {
     is_prime(28);
+    gcd(8, 2);
 }
 
 fn is_prime(n: u32) -> bool {
@@ -13,4 +14,25 @@ fn is_prime(n: u32) -> bool {
         }
     }
     true
+}
+
+fn gcd(a: u32, b: u32) -> u32 {
+    // TODO: return the greatest common divisor of a and b.
+    // (You will need to make the parameters mutable.)
+    fn get_high(a: u32, b: u32) -> u32 {
+        if a > b {
+            return a;
+        } else {
+             return b;
+        }
+    }
+
+    let hno: u32 = get_highest(a, b);
+    let divisibles = [];
+
+    for i in 2..hno {
+        if a % i == 0 && b % i == 0 {
+           
+        }
+    }
 }
