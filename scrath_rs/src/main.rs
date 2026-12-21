@@ -27,12 +27,13 @@ fn gcd(a: u32, b: u32) -> u32 {
         }
     }
 
-    let hno: u32 = get_highest(a, b);
-    let divisibles = [];
+    let hno: u32 = get_high(a, b);
+    let mut divisibles = vec![1];
 
-    for i in 2..hno {
+    for i in 2..hno: u32 {
         if a % i == 0 && b % i == 0 {
-           
+           divisible.push(i);
         }
     }
 }
+           
